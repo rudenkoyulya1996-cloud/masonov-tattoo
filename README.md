@@ -29,15 +29,15 @@
 
 ## Telegram Mini App
 
-Пам'ятка відкривається всередині Telegram за посиланням `t.me/ІМ'Я_БОТА/pamyatka`.
+Пам'ятка відкривається всередині Telegram за посиланням `t.me/masonov_tattoo_bot/pamyatka`.
 
 Персональні посилання для Telegram (в кінці додається `?startapp=...`):
 
 | Що | Посилання |
 |---|---|
-| Класичне загоєння | `t.me/ІМ'Я_БОТА/pamyatka?startapp=after_20261120_classic` |
-| Плівка, 4 дні | `t.me/ІМ'Я_БОТА/pamyatka?startapp=after_20261120_film4` |
-| Підготовка до сеансу | `t.me/ІМ'Я_БОТА/pamyatka?startapp=before_202611201400` |
+| Класичне загоєння | `t.me/masonov_tattoo_bot/pamyatka?startapp=after_20261120_classic` |
+| Плівка, 4 дні | `t.me/masonov_tattoo_bot/pamyatka?startapp=after_20261120_film4` |
+| Підготовка до сеансу | `t.me/masonov_tattoo_bot/pamyatka?startapp=before_202611201400` |
 
 Дата пишеться без дефісів: `20261120` = 20 листопада 2026. Дата з часом: `202611201400` = 20 листопада о 14:00.
 
